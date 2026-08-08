@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio website for Ercan Erberk, Lead System Engineering professional focused on Azure, Databricks, security, DevOps, and enterprise systems integration." />
+  <title>Ercan Erberk | Cloud, Data & Systems Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#top">EE</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#focus">Focus</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Lead System Engineering • Azure • Databricks • Security</p>
+          <h1>Ercan Erberk</h1>
+          <p class="hero-subtitle">
+            Senior Systems and Telecommunications Engineer with 20+ years of experience helping enterprise teams connect business needs with practical technical solutions.
+          </p>
+          <p class="hero-text">
+            I work at the intersection of cloud architecture, data platforms, DevOps, security reviews, and systems integration. My strength is helping teams clarify the path, validate the design, and move complex technical work forward without unnecessary noise.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">View Work</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <aside class="profile-card reveal" aria-label="Profile summary">
+          <div class="avatar">EE</div>
+          <h2>Systems Integrator. Technical Coordinator. Trusted Advisor.</h2>
+          <ul class="quick-facts">
+            <li><span>Current Role</span><strong>Lead System Engineering, AT&amp;T</strong></li>
+            <li><span>Location</span><strong>California, United States</strong></li>
+            <li><span>Core Areas</span><strong>Azure, Databricks, DevOps, Security</strong></li>
+            <li><span>Education</span><strong>MSc Engineering Management, PhD Contemporary Management &amp; Marketing</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container narrow reveal">
+        <p class="section-label">About</p>
+        <h2>I help teams make complex systems understandable, secure, and workable.</h2>
+        <p>
+          My background spans telecom, enterprise infrastructure, R&amp;D, cloud architecture, quality engineering, and security-oriented project support. I am not a person who tries to overcomplicate things. I focus on understanding the real requirement, identifying the dependencies, and helping teams choose an approach that can actually be implemented.
+        </p>
+        <p>
+          In recent work, I have supported proof-of-concept and modernization efforts involving Azure App Services, Docker and JFrog image workflows, Azure Storage, Entra ID and RBAC, Databricks, private endpoint networking, proxy troubleshooting, Terraform, GitHub Actions, and threat intelligence integrations.
+        </p>
+      </div>
+    </section>
+
+    <section id="focus" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">Focus Areas</p>
+          <h2>Where I Add Value</h2>
+          <p>Practical engineering support across architecture, implementation, security, and coordination.</p>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card reveal">
+            <div class="icon">☁</div>
+            <h3>Cloud Architecture</h3>
+            <p>Azure application hosting, storage integration, network planning, private endpoints, and deployment readiness.</p>
+          </article>
+          <article class="focus-card reveal">
+            <div class="icon">▣</div>
+            <h3>Data Platforms</h3>
+            <p>Databricks integration, ingestion patterns, streaming design discussions, and practical data workflow enablement.</p>
+          </article>
+          <article class="focus-card reveal">
+            <div class="icon">✓</div>
+            <h3>Security and Compliance</h3>
+            <p>RBAC, access control, secure connectivity, compliance review support, and thoughtful risk reduction.</p>
+          </article>
+          <article class="focus-card reveal">
+            <div class="icon">↔</div>
+            <h3>Systems Integration</h3>
+            <p>Connecting people, platforms, vendors, and requirements so technical work can move forward clearly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">Selected Work</p>
+          <h2>Representative Projects</h2>
+          <p>Examples of the kind of enterprise technical work I support. Replace or expand these cards as needed.</p>
+        </div>
+        <div class="project-toolbar reveal">
+          <label for="projectFilter">Filter projects</label>
+          <input id="projectFilter" type="search" placeholder="Try Azure, Databricks, DevOps, Security" />
+        </div>
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card reveal" data-keywords="azure mascert databricks private endpoints rbac security cloud">
+            <p class="project-type">Azure / Enterprise Cloud</p>
+            <h3>mASCERT Cloud Architecture Support</h3>
+            <p>Supported architecture planning, private networking, access control discussions, Databricks integration, deployment coordination, and security review activities for enterprise cloud modernization.</p>
+            <div class="tags"><span>Azure</span><span>Databricks</span><span>RBAC</span><span>Private Endpoints</span></div>
+          </article>
+          <article class="project-card reveal" data-keywords="genie ai data enterprise integration databricks">
+            <p class="project-type">AI / Data Enablement</p>
+            <h3>Genie and AI Platform Evaluation</h3>
+            <p>Helped evaluate practical integration paths for AI-enabled workflows, enterprise data access, and secure platform connectivity.</p>
+            <div class="tags"><span>AI</span><span>Data Engineering</span><span>Integration</span></div>
+          </article>
+          <article class="project-card reveal" data-keywords="devops terraform github actions docker jfrog azure app services">
+            <p class="project-type">DevOps / Automation</p>
+            <h3>Container and Deployment Workflows</h3>
+            <p>Worked with Docker image creation, JFrog workflows, Terraform, GitHub Actions, and Azure App Services to support more repeatable cloud deployments.</p>
+            <div class="tags"><span>Docker</span><span>JFrog</span><span>Terraform</span><span>GitHub Actions</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">Experience</p>
+          <h2>Professional Snapshot</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <p class="timeline-date">Current</p>
+              <h3>Lead System Engineering, AT&amp;T</h3>
+              <p>Supports enterprise architecture, cloud integration, security/compliance coordination, and cross-functional technical delivery.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <p class="timeline-date">Previous Roles</p>
+              <h3>Systems, Telecom, R&amp;D, and Quality Engineering</h3>
+              <p>Experience across startups, AT&amp;T Labs, telecom infrastructure, enterprise systems, and technical project leadership.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <p class="timeline-date">Education</p>
+              <h3>Engineering and Management Background</h3>
+              <p>MSc in Engineering Management and PhD in Contemporary Management &amp; Marketing, combining technical depth with organizational understanding.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quote-section">
+      <div class="container narrow reveal">
+        <blockquote>
+          “My work is about making the path clearer: understanding the real problem, connecting the right people, validating the architecture, and helping the team move forward.”
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="section-label">Contact</p>
+          <h2>Let's Connect</h2>
+          <p>If you want to discuss cloud architecture, Databricks, DevOps, security-oriented design, or enterprise systems integration, feel free to reach out.</p>
+        </div>
+        <div class="contact-card reveal">
+          <a href="mailto:ercan.erberk@gmail.com">ercan.erberk@gmail.com</a>
+          <a href="https://www.linkedin.com/in/ercanerberk/" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+          <a href="https://github.com/mrmisteral" target="_blank" rel="noreferrer">GitHub Profile</a>
+          <a href="Resume_ErcanERBERK.docx" target="_blank" rel="noreferrer">Download Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ercan Erberk. Built for GitHub Pages.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
